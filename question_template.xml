@@ -1,0 +1,54 @@
+<!-- QUESTION -->
+<question type="multichoice">
+<name>
+<text>{{ title | e }}</text>
+</name>
+<questiontext format="html">
+<text>
+<![CDATA[{{ prompt }}]]>
+</text>
+</questiontext>
+<generalfeedback format="html">
+<text/>
+</generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<idnumber/>
+<single>true</single>
+<shuffleanswers>true</shuffleanswers>
+<answernumbering>none</answernumbering>
+<showstandardinstruction>1</showstandardinstruction>
+<correctfeedback format="html">
+<text>
+<![CDATA[ Your answer is correct.<br> ]]>
+</text>
+</correctfeedback>
+<partiallycorrectfeedback format="html">
+<text>
+<![CDATA[ Your answer is partially correct.<br> ]]>
+</text>
+</partiallycorrectfeedback>
+<incorrectfeedback format="html">
+<text>Your answer is incorrect.</text>
+</incorrectfeedback>
+<shownumcorrect/>
+<answer fraction="100" format="html">
+<text>
+<![CDATA[{{ correct_answer }}]]>
+</text>
+<feedback format="html">
+<text/>
+</feedback>
+</answer>
+{% for wrong_answer in wrong_answers %}
+<answer fraction="-25" format="html">
+<text>
+<![CDATA[{{ wrong_answer }}]]>
+</text>
+<feedback format="html">
+<text/>
+</feedback>
+</answer>
+{% endfor %}
+</question>

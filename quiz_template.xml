@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category">
+  <category>
+    <text>$course$/LE/{{ category | e }}</text>
+  </category>
+</question>
+{% for question in quiz %}
+  {{ question }}
+{% endfor %}
+</quiz>
